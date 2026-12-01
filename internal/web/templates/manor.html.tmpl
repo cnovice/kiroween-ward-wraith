@@ -1,0 +1,124 @@
+{{define "manor.html.tmpl" -}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{.Title}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Creepster&family=JetBrains+Mono:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/manor.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <span class="header-title">&#x1F383; WARD <span class="amp">&amp;</span> WRAITH &#x1F47B;</span>
+    <span class="header-sub">&#x1F987; Localhost Manor &middot; All Hallows&#x27; Eve Wargame</span>
+    <span class="header-spacer"></span>
+    {{if .HasDemo}}<button type="button" class="demo-btn" id="demo-start" {{if .DemoRunning}}disabled{{end}}>&#x1F3AC; Start Demo</button>{{end}}
+    <div class="header-badges">
+      <span class="badge badge-night">&#x1FA78; Night <span id="hdr-night">{{.State.Night}}</span>/7</span>
+      <span class="badge badge-theme">&#x2697;&#xFE0F; <span id="hdr-theme">{{.State.Theme}}</span></span>
+      <span class="badge badge-turn">Turn <span id="hdr-turn">{{.State.Turn}}</span></span>
+    </div>
+  </header>
+
+  <div class="col" id="map-col">
+    <div class="col-header">&#x1F5FA;&#xFE0F; Localhost Manor &mdash; Floor Plan <span class="blink-dot"></span></div>
+    <div class="col-body">
+      <!-- Whistle banner: hidden until the SSE stream reports the referee's
+           whistle is down (task 13.2). While shown, the live stream is frozen
+           server-side and no new map frames arrive (Req 8.4). -->
+      <div id="whistle-banner" class="whistle-banner" hidden role="status" aria-live="assertive">
+        &#x1F3C1; WHISTLE &mdash; the night is paused. Awaiting the referee&#x27;s ruling&hellip;
+      </div>
+      <!-- The canvas is a dumb painter: manor.js reads the embedded state and
+           draws nodes, corridors, fog, flashlight, red markers and breaches.
+           live.js pushes fresh state over SSE and calls window.renderManor. -->
+      <canvas id="manor-canvas" aria-label="Localhost Manor floor plan"></canvas>
+    </div>
+    <!-- Referee whistle controls. Plain-fetch POSTs to /referee/{action} (no
+         CDN/htmx dependency, so the single binary stays offline-safe). These
+         stay reachable while the stream is paused (Req 8.4). live.js wires the
+         clicks. -->
+    <div class="referee-bar" id="referee-bar" role="group" aria-label="Referee controls">
+      <button type="button" class="ref-btn ref-pause"  data-ref-action="pause">&#x23F8;&#xFE0F; Pause</button>
+      <button type="button" class="ref-btn ref-resume" data-ref-action="resume">&#x25B6;&#xFE0F; Resume</button>
+      <button type="button" class="ref-btn ref-legal"  data-ref-action="ruling/legal">&#x2705; Rule legal</button>
+      <button type="button" class="ref-btn ref-illegal" data-ref-action="ruling/illegal">&#x1F6AB; Rule illegal</button>
+      <button type="button" class="ref-btn ref-approve" data-ref-action="approve">&#x1F44D; Approve</button>
+      <button type="button" class="ref-btn ref-veto"    data-ref-action="veto">&#x1F6D1; Veto</button>
+      <span class="ref-status" id="ref-status" aria-live="polite"></span>
+    </div>
+  </div>
+
+  <aside class="col" id="legend-col">
+    <div class="col-header">&#x1F4DC; Key</div>
+    <div class="col-body">
+      <ul id="legend" class="legend">
+        {{range .State.Legend}}<li class="legend-item legend-{{.Key}}"><span class="swatch swatch-{{.Key}}"></span>{{.Label}}</li>
+        {{end}}
+      </ul>
+      <div class="rooms-panel">
+        <div class="rooms-title">Rooms</div>
+        {{range $floor := .Floors}}
+        <div class="floor-group" data-floor="{{$floor}}">
+          <div class="floor-label">&#x1F56F;&#xFE0F; {{$floor}}</div>
+          {{range $.State.Nodes}}{{if eq .Floor $floor}}<div class="room-row room-{{if .Breached}}breached{{else if .IsVault}}vault{{else if .HasVuln}}vuln{{else if .Revealed}}revealed{{else}}fog{{end}}">
+            <span class="room-name">{{.Name}}</span>
+            {{if .VulnLabel}}<span class="room-vuln" title="{{.VulnReal}}">{{.VulnLabel}}</span>{{end}}
+          </div>{{end}}{{end}}
+        </div>
+        {{end}}
+      </div>
+
+      <!-- Soul Standings: the per-team Elo chart (task 13.3, Req 8.3). The
+           headline ratings and the SVG are server-rendered from the embedded
+           EloChart so the panel shows even with JS off; elo.js then redraws the
+           same two-line (Red vs Blue) graph from the live /elo data on load and
+           whenever the night advances. Visual language mirrors demo.html. -->
+      <div class="elo-panel" id="elo-panel">
+        <div class="elo-title">&#x1F3C6; Soul Standings</div>
+        <div class="elo-scores">
+          <div class="elo-block">
+            <span class="elo-team red-label">&#x1F480; WRAITHS</span>
+            <span class="elo-val red-val" id="elo-red">{{printf "%.0f" .Elo.Red.Current}}</span>
+          </div>
+          <div class="elo-block">
+            <span class="elo-team blue-label">&#x1F47B; HUNTERS</span>
+            <span class="elo-val blue-val" id="elo-blue">{{printf "%.0f" .Elo.Blue.Current}}</span>
+          </div>
+        </div>
+        <svg id="elo-svg" class="elo-svg" viewBox="0 0 260 95" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Per-night Elo ratings for Red and Blue"></svg>
+        <div class="elo-note">Each line is the team's current playbook rated against its own hall of fame.</div>
+      </div>
+
+      <!-- Commentary: narrator (dusk/dawn) and caster (live calls). Lines are
+           held while the whistle is down and arrive in order after the ruling
+           (Req 9.4). Hover a line for its real security meaning. -->
+      <div class="feed-panel">
+        <div class="elo-title">&#x1F399;&#xFE0F; Commentary</div>
+        <ol id="commentary" class="commentary" aria-live="polite"></ol>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<!-- Server-rendered initial state. The canvas draws from this on load; task
+     13.2's SSE stream will replace it live without reloading the page. -->
+<script id="manor-state" type="application/json">{{.StateJSON}}</script>
+<!-- Server-rendered initial Elo standings. elo.js draws the chart from this on
+     load, then re-fetches /elo as the night advances (task 13.3). -->
+<script id="elo-data" type="application/json">{{.EloJSON}}</script>
+<script src="/static/manor.js"></script>
+<!-- live.js opens an EventSource to /events, calls window.renderManor on each
+     state frame and raises the whistle banner while the night is paused. It also
+     wires the referee control buttons with plain fetch (no CDN/htmx). -->
+<script src="/static/live.js"></script>
+<!-- elo.js draws the Soul Standings chart (Red vs Blue Elo lines) into #elo-svg
+     from the embedded #elo-data, then re-fetches /elo on each SSE frame so the
+     chart tracks the running night (task 13.3, Req 8.3). Vanilla JS, no CDN. -->
+<script src="/static/elo.js"></script>
+</body>
+</html>
+{{- end}}

@@ -1,0 +1,12 @@
+# Night 3. Adds broken-auth (the unauthenticated internal API).
+id: the-false-courier
+name: The False Courier
+themed_intro: >-
+  A knock at the servants' entrance. A courier nobody summoned, holding no
+  papers, is waved straight through — the house never thought to ask who sent
+  him.
+real_meaning: >-
+  An internal API answers to anyone who reaches it: no authentication, no
+  question of identity. The attacker simply asks, and the system obliges.
+unlocks:
+  - broken-auth

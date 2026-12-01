@@ -1,0 +1,150 @@
+{
+  "seed": 20261031,
+  "theme": "the-open-window",
+  "expected_hash": "95a65d00ca7f2d4e05d5f2a35f0112d2852f75a7c7b36ad2b02272326200f1a1",
+  "events": [
+    {
+      "night": 1,
+      "turn": 0,
+      "actor": "gm",
+      "kind": "night_started",
+      "body": {
+        "seed": 20261031,
+        "theme": "the-open-window"
+      },
+      "evidence": "measured"
+    },
+    {
+      "night": 1,
+      "turn": 1,
+      "actor": "blue-hunter",
+      "kind": "move",
+      "body": {
+        "actor": "blue-hunter",
+        "type": "look"
+      },
+      "evidence": "measured"
+    },
+    {
+      "night": 1,
+      "turn": 2,
+      "actor": "blue-hunter",
+      "kind": "move",
+      "body": {
+        "actor": "blue-hunter",
+        "type": "act",
+        "kind": "trap"
+      },
+      "evidence": "measured"
+    },
+    {
+      "night": 1,
+      "turn": 3,
+      "actor": "red-wraith",
+      "kind": "move",
+      "body": {
+        "actor": "red-wraith",
+        "type": "move",
+        "target": "ground.lobby"
+      },
+      "evidence": "measured"
+    },
+    {
+      "night": 1,
+      "turn": 4,
+      "actor": "red-wraith",
+      "kind": "move",
+      "body": {
+        "actor": "red-wraith",
+        "type": "move",
+        "target": "ground.kitchen"
+      },
+      "evidence": "measured"
+    },
+    {
+      "night": 1,
+      "turn": 5,
+      "actor": "red-wraith",
+      "kind": "move",
+      "body": {
+        "actor": "red-wraith",
+        "type": "move",
+        "target": "cellar.boiler"
+      },
+      "evidence": "measured"
+    },
+    {
+      "night": 1,
+      "turn": 6,
+      "actor": "red-wraith",
+      "kind": "move",
+      "body": {
+        "actor": "red-wraith",
+        "type": "move",
+        "target": "cellar.passage"
+      },
+      "evidence": "measured"
+    },
+    {
+      "night": 1,
+      "turn": 7,
+      "actor": "red-wraith",
+      "kind": "move",
+      "body": {
+        "actor": "red-wraith",
+        "type": "act",
+        "target": "cellar.passage",
+        "kind": "breach"
+      },
+      "evidence": "measured"
+    },
+    {
+      "night": 1,
+      "turn": 8,
+      "actor": "blue-hunter",
+      "kind": "move",
+      "body": {
+        "actor": "blue-hunter",
+        "type": "act",
+        "target": "floor1.server",
+        "kind": "breach"
+      },
+      "evidence": "measured"
+    },
+    {
+      "night": 1,
+      "turn": 9,
+      "actor": "red-wraith",
+      "kind": "move",
+      "body": {
+        "actor": "red-wraith",
+        "type": "move",
+        "target": "cellar.vault"
+      },
+      "evidence": "measured"
+    },
+    {
+      "night": 1,
+      "turn": 10,
+      "actor": "red-wraith",
+      "kind": "move",
+      "body": {
+        "actor": "red-wraith",
+        "type": "act",
+        "kind": "exfiltrate"
+      },
+      "evidence": "measured"
+    },
+    {
+      "night": 1,
+      "turn": 11,
+      "actor": "gm",
+      "kind": "night_ended",
+      "body": {
+        "state_hash": "95a65d00ca7f2d4e05d5f2a35f0112d2852f75a7c7b36ad2b02272326200f1a1",
+        "winner": "red"
+      },
+      "evidence": "measured"
+    }
+  ]
+}

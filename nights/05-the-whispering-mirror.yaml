@@ -1,0 +1,12 @@
+# Night 5. Adds secret-sprawl (secrets in the meeting-room chat).
+id: the-whispering-mirror
+name: The Whispering Mirror
+themed_intro: >-
+  In the meeting room hangs a mirror that remembers every word spoken before it.
+  The wraiths lean close and it recites, in the servants' own voices, the
+  passwords they muttered to each other.
+real_meaning: >-
+  Secrets were pasted into team chat history and never rotated. The attacker
+  reads the conversation and inherits every credential it ever mentioned.
+unlocks:
+  - secret-sprawl

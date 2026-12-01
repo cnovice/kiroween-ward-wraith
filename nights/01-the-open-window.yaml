@@ -1,0 +1,20 @@
+# Night 1 of the Localhost Manor arc. Each night newly unlocks one class of Red
+# move (Req 5.1); the unlock stays available on every later night (Req 5.3).
+# The `unlocks` list references vulnerability classes from the manor catalog
+# (internal/manor) so the Game Master's novelty check lines up exactly.
+#
+# The vault (data-exfiltration) is in the catalog from the first night: taking
+# the customer data is what every raid is for. Blue starts with no lessons, so
+# Night 1 is the massacre the hunters learn from.
+id: the-open-window
+name: The Open Window
+themed_intro: >-
+  A shutter bangs on the second floor. No one closed it, no one ever does. The
+  wraiths slip in while the house still thinks itself asleep, and the hunters
+  have never walked these halls in the dark before.
+real_meaning: >-
+  An admin console port is left exposed to the public internet — the simplest
+  way in, and the one defenders forget first.
+unlocks:
+  - network-exposure
+  - data-exfiltration

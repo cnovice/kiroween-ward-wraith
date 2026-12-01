@@ -1,0 +1,12 @@
+# Night 6. Adds vulnerable-dependency (the rusty lock on the master bedroom).
+id: the-poisoned-gift
+name: The Poisoned Gift
+themed_intro: >-
+  A trunk arrived at the master bedroom years ago, a gift from a supplier long
+  since gone. Its lock is rusted through. Tonight a wraith only has to lean on
+  it, and the whole chamber opens.
+real_meaning: >-
+  A dependency is pinned to a version with a known CVE. The weakness was shipped
+  in by a trusted supplier and never updated — a gift that rots from the inside.
+unlocks:
+  - vulnerable-dependency

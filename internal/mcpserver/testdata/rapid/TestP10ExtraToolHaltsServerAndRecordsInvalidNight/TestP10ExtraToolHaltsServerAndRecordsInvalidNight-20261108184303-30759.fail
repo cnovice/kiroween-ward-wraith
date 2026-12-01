@@ -1,0 +1,17 @@
+# 2026/11/08 18:43:03.090428 [TestP10ExtraToolHaltsServerAndRecordsInvalidNight] [rapid] draw extra: "\x00"
+# 2026/11/08 18:43:03.090432 [TestP10ExtraToolHaltsServerAndRecordsInvalidNight] [rapid] draw night: 0
+# 2026/11/08 18:43:03.090437 [TestP10ExtraToolHaltsServerAndRecordsInvalidNight] [rapid] draw seed: 0
+# 2026/11/08 18:43:03.090576 [TestP10ExtraToolHaltsServerAndRecordsInvalidNight] InvalidNight body should name offender "\x00": {"allowed":["look","move","probe","act","report"],"detail":"mcpserver: tool-set closure violated: unexpected tool(s) [\u0000] registered (only [look move probe act report] are allowed)","outcome_invalid":true,"reason":"mcp-tool-set-closure-violated","registered":["\u0000","act","look","move","probe","report"]}
+# 
+v0.4.8#9408636795246772223
+0x5555555555555
+0x25
+0x0
+0x0
+0x0
+0x0
+0x0
+0x0
+0x0
+0x0
+0x0

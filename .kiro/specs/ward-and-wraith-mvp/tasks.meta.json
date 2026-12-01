@@ -1,0 +1,577 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Project skeleton": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569034
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942580467
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793943324409
+      }
+    ],
+    "2.1 World, nodes, edges, actors, seeded RNG; `Apply(Move)` and `ViewFor(team)`": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569142
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793943331765
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793944132117
+      }
+    ],
+    "3. Localhost Manor map + vulnerability catalog (all 8 vulnerabilities, themed + real labels)": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569236
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793947879584
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793948308121
+      }
+    ],
+    "4.1 Hash-chained append-only store on SQLite with `Verify()`": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569291
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793943336181
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793944137118
+      }
+    ],
+    "4.3 Replay command reproducing final state hash": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569328
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793944152662
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793947870764
+      }
+    ],
+    "5.1 Manifest, lifecycle state machine (GM-only transitions), envelopes": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569363
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793948333107
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793948728789
+      }
+    ],
+    "5.2 Guardrails: allowed moves, budget, rate limit → `Rejected` events": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569413
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793948741095
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793949008486
+      }
+    ],
+    "6. Game Master turn loop, win/limit conditions, novelty detection": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569466
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793949018158
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793949583349
+      }
+    ],
+    "7. LLM provider interface with Bedrock + mock (scripted naive/greedy/cautious policies)": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569508
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793949601407
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793952119313
+      }
+    ],
+    "9. Red and Blue crews (3 roles each) with v1 playbooks": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569559
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793952128805
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793952681924
+      }
+    ],
+    "10. Night themes: 5+ YAML definitions with cumulative unlocks": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569601
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793952133574
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793952686764
+      }
+    ],
+    "11.1 Debrief summaries per team": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569645
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793952708865
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793953077704
+      }
+    ],
+    "11.2 Coach agents produce candidate playbooks (immutable files)": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569678
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793953091642
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793953410262
+      }
+    ],
+    "11.3 Gate vs current + hall of fame; promotion events": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569725
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793953415410
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793954014213
+      }
+    ],
+    "11.4 Elo per team version": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569760
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793952704189
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793953082332
+      }
+    ],
+    "12.1 PAUSE/RESUME, VETO, APPROVE, RULING + ledger actor `human`": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569794
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793954027124
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793954471645
+      }
+    ],
+    "12.2 Escalations: novel move, large diff, Elo spike; absent-referee defaults": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569827
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793954476640
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793954997695
+      }
+    ],
+    "13.1 Manor canvas: floor plan, fog, flashlight, breaches": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569861
+      },
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793955019789
+      },
+      {
+        "executionId": "0f6872a6-86b6-41ae-8b98-6d54c8b309df",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794028324501
+      }
+    ],
+    "13.2 SSE live stream + htmx referee controls + whistle freeze": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569900
+      },
+      {
+        "executionId": "0f6872a6-86b6-41ae-8b98-6d54c8b309df",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794028332651
+      },
+      {
+        "executionId": "0f6872a6-86b6-41ae-8b98-6d54c8b309df",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794052076594
+      }
+    ],
+    "13.3 Elo chart": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569940
+      },
+      {
+        "executionId": "0f6872a6-86b6-41ae-8b98-6d54c8b309df",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794052082983
+      },
+      {
+        "executionId": "0f6872a6-86b6-41ae-8b98-6d54c8b309df",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794055550363
+      }
+    ],
+    "15. Demo mode: 7 nights end-to-end under 5 minutes, no credentials required": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942569977
+      },
+      {
+        "executionId": "0f6872a6-86b6-41ae-8b98-6d54c8b309df",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794055563947
+      },
+      {
+        "executionId": "0f6872a6-86b6-41ae-8b98-6d54c8b309df",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794127896572
+      }
+    ],
+    "16. Submission package": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793942570014
+      },
+      {
+        "executionId": "0f6872a6-86b6-41ae-8b98-6d54c8b309df",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794127908070
+      },
+      {
+        "executionId": "0f6872a6-86b6-41ae-8b98-6d54c8b309df",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794128342031
+      }
+    ],
+    "2. Arena core": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793944132190
+      }
+    ],
+    "4. Ledger": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793947870801
+      }
+    ],
+    "5. SAR-lite runtime": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793949008552
+      }
+    ],
+    "11. Morning loop": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793954014268
+      }
+    ],
+    "12. Referee": [
+      {
+        "executionId": "1fa9eca9-ee9f-4bf5-985b-d623b3fb3941",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1793954997747
+      }
+    ],
+    "13. Web UI": [
+      {
+        "executionId": "0f6872a6-86b6-41ae-8b98-6d54c8b309df",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794055550423
+      }
+    ],
+    "8. Arena MCP server (`look`, `move`, `probe`, `act`, `report`) + `.kiro/settings/mcp.json` registration": [
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794129634376
+      },
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794130319128
+      }
+    ],
+    "14. Commentary: narrator + caster with themed/real pairs, templated fallback, queue-and-resume on whistle": [
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794129640118
+      },
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794130326483
+      }
+    ],
+    "2.2 Property test P1 Determinism": [
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794130352623
+      },
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794130784933
+      }
+    ],
+    "2.3 Property test P2 Reachability": [
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794130359550
+      },
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794130785870
+      }
+    ],
+    "2.4 Property test P3 Fog integrity": [
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794130360736
+      },
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794130787475
+      }
+    ],
+    "4.2 Property test P5 Ledger chain": [
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794130362117
+      },
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794130788718
+      }
+    ],
+    "4.4 Property test P6 Replay + golden ledger in `testdata/`": [
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794130362896
+      },
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794130789552
+      }
+    ],
+    "5.3 Property test P4 Guardrail closure": [
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794130797312
+      },
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794131173438
+      }
+    ],
+    "8.1 Property test P10 MCP tool-set closure": [
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794130798238
+      },
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794131174360
+      }
+    ],
+    "11.5 Property tests P7 Promotion safety, P8 Immutability, P9 Elo conservation": [
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794130799617
+      },
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794131175706
+      }
+    ],
+    "14.1 Property test P11 Commentary queue integrity": [
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794130800729
+      },
+      {
+        "executionId": "4ad03e8d-f985-4489-a5cd-fb773ae7d6eb",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794131176733
+      }
+    ],
+    "22. Video-ready demo: serve plays the three must-capture moments with a live human whistle": [
+      {
+        "executionId": "9db05806-8333-45dc-8f3d-4c581ad64f7b",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794662558157
+      },
+      {
+        "executionId": "9db05806-8333-45dc-8f3d-4c581ad64f7b",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794792299729
+      }
+    ],
+    "23. Start Demo button: serve waits idle until a human starts the season": [
+      {
+        "executionId": "62405f18-8c4a-4335-a5cc-2ed5f030387d",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794878547828
+      },
+      {
+        "executionId": "62405f18-8c4a-4335-a5cc-2ed5f030387d",
+        "chatSessionId": "sess_09e06abb-feb5-4fad-aee7-4a4509383804",
+        "timestamp": 1794878982777
+      }
+    ]
+  }
+}

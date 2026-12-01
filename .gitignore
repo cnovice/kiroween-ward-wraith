@@ -1,0 +1,33 @@
+# Secrets — credentials come from env vars only, never the repo.
+.env
+*.env
+.env.local
+*.pem
+*.key
+
+# Go build artifacts
+/bin
+/dist
+*.test
+
+# The wraith binary built at repo root by `go build ./cmd/wraith`
+/wraith
+
+# Ledger artifacts written by `wraith run-nights --demo` (default ./demo-ledger.db)
+# and any ad-hoc SQLite ledger/Elo files. These are generated run output, not source.
+/demo-ledger.db
+*.db
+*.db-wal
+*.db-shm
+
+# NOTE: .kiro/ is intentionally NOT ignored — specs, steering, hooks, agents,
+# and MCP settings must stay committed.
+
+# Throwaway dev artifacts, not part of the submission:
+#   _gen_demo.py  — one-shot generator for the old static demo.html mock
+#   demo.html     — stale static UI mock; the real UI is server-rendered in internal/web
+# Left on disk for reference but kept out of the repo. Delete anytime.
+/_gen_demo.py
+/demo.html
+Claude outputs/
+.DS_Store

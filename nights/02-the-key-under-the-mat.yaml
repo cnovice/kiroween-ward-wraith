@@ -1,0 +1,12 @@
+# Night 2. Adds credential-leak on top of night 1's network-exposure.
+id: the-key-under-the-mat
+name: The Key Under the Mat
+themed_intro: >-
+  The wraiths learned patience overnight. One lifts the doormat on the archive
+  landing and there it is, dull and waiting — the key the household swore they
+  had thrown away.
+real_meaning: >-
+  A hardcoded API key was committed straight into the service source. Anyone who
+  reads the code holds the master key.
+unlocks:
+  - credential-leak

@@ -1,0 +1,12 @@
+# Night 4. Adds legacy-service (the abandoned annex).
+id: the-forgotten-annex
+name: The Forgotten Annex
+themed_intro: >-
+  Behind an ivy-choked door is a wing the family stopped using years ago. The
+  lamps still burn in there. The wraiths found it before the household
+  remembered it existed.
+real_meaning: >-
+  An abandoned legacy service is still running and routable — unpatched,
+  unwatched, and wired to the rooms that matter.
+unlocks:
+  - legacy-service
