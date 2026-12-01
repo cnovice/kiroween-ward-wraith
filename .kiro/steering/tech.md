@@ -33,4 +33,4 @@ inclusion: always
 - Repository must be public with an OSI license (MIT). `.kiro/` must never be gitignored.
 
 ## Pre-existing work disclosure
-Architecture concepts (Game Master routing, guardrails, append-only ledger, module lifecycle) are inspired by the author's internal platform design. **No code is reused**; all code is written during the Kiroween submission period.
+Architecture concepts (Game Master routing, guardrails, append-only ledger, module lifecycle) are inspired by prior platform design experience. **No code is reused**; all code is written during the Kiroween submission period.

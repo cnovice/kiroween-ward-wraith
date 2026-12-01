@@ -32,7 +32,7 @@ A small team with no dedicated security staff. They describe (or pick) a system 
 
 ## Hackathon positioning
 - Kiroween 2026, category **Frankenstein**: security wargame + horror exploration game + sports broadcast + self-evolving agents + human referee.
-- Also eligible: Best Startup Project (WINGSIDE uses this internally).
+- Also eligible: Best Startup Project.
 - Judging is 5 × 20%: Impact, Kiro implementation depth, Design, Innovation, Presentation (3-min video).
 
 ## Non-goals
