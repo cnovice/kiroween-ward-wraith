@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: ward-and-wraith
+    runtime: docker
+    plan: free
+    branch: deploy/render
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /state
+    autoDeploy: true
