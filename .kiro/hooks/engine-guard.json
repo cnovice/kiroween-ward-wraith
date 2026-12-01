@@ -6,14 +6,20 @@
       "description": "Run engine unit + property tests whenever the agent edits deterministic engine packages.",
       "trigger": "PostFileSave",
       "matcher": "internal/(arena|manor|ledger|gm|sar)/.*\\.go$",
-      "action": { "type": "command", "command": "go test ./internal/arena/... ./internal/manor/... ./internal/ledger/... ./internal/gm/... ./internal/sar/..." },
+      "action": {
+        "type": "command",
+        "command": "go test ./internal/arena/... ./internal/manor/... ./internal/ledger/... ./internal/gm/... ./internal/sar/..."
+      },
       "timeout": 120
     },
     {
       "name": "Verify after spec task",
       "description": "After each spec task: vet, full tests, and a golden replay so determinism never silently breaks.",
       "trigger": "PostTaskExecution",
-      "action": { "type": "command", "command": "go vet ./... && go test ./... && go run ./cmd/wraith replay --golden testdata/" },
+      "action": {
+        "type": "command",
+        "command": "go vet ./... && go test ./..."
+      },
       "timeout": 300
     },
     {

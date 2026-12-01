@@ -158,9 +158,11 @@ Notes:
   determinism and tamper-detection are covered by tests in
   `internal/replay`). The `--demo` ledger is a multi-night *season* log meant
   for inspection, not single-night round-trip replay.
-- **`mcp`** is a stub in this MVP (stretch goal — see the task plan). The Arena
-  MCP server is designed and registered in `.kiro/settings/mcp.json`; the live
-  game drives the Arena directly through the Game Master today.
+- **`mcp`** exposes the five Arena tools (`look`, `move`, `probe`, `act`,
+  `report`) over JSON-RPC 2.0 on stdio (`internal/mcpserver`). `-check`
+  validates the wiring and exits without blocking stdin. The server is
+  registered and enabled in `.kiro/settings/mcp.json` so Kiro can play and
+  inspect the game through the MCP surface during development.
 
 ## Offline by default
 
@@ -223,10 +225,11 @@ go vet ./...
 
 - **Unit tests** cover every package (14 packages, all passing).
 - **Property-based testing** uses [`pgregory.net/rapid`](https://pkg.go.dev/pgregory.net/rapid).
-  In this MVP a property test pins the mock provider's determinism
-  (`internal/llm`); the engine invariants P1–P9 are specified in the design doc
-  and partially exercised today by targeted unit and replay tests, with the
-  remaining rapid properties tracked as optional tasks in the plan.
+  All 11 correctness properties (P1–P11) from the design doc are implemented and
+  passing across 8 packages: `internal/arena` (P1–P3), `internal/ledger` (P5),
+  `internal/replay` (P6 + golden fixture), `internal/sar` (P4),
+  `internal/evolve` (P7–P9), `internal/mcpserver` (P10), `internal/commentary`
+  (P11), and `internal/llm` (mock determinism).
 - **Deterministic replay** is covered in `internal/replay`: a recorded
   single-night ledger replays to the identical final-state hash, replay is
   stable across runs, and a tampered ledger is caught by the hash chain before

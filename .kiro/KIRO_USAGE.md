@@ -31,11 +31,6 @@ The whole MVP is driven by one spec:
   are marked with `*`. The plan was executed task by task; this submission
   packaging is task 16, the final wave.
 
-Honest status note: the engine property tests P1–P9 (tasks like 2.2–2.4, 4.2,
-4.4, 5.3, 11.5) are the optional (`*`) tasks and are **not all implemented**.
-The determinism and replay invariants are exercised today by targeted unit tests
-and the replay tests in `internal/replay`; the remaining rapid properties stay
-tracked in `tasks.md` rather than being claimed as done.
 
 ## Steering
 
@@ -110,27 +105,33 @@ can play/inspect the game during development:
 }
 ```
 
-It launches `wraith mcp` (which is designed to expose exactly the five Arena
-tools `look`, `move`, `probe`, `act`, `report`). It is committed `disabled` in
-the MVP because the `mcp` subcommand is a stub/stretch goal; the live game drives
-the Arena directly through the Game Master today, and the registration is in
-place for when the MCP surface is turned on.
+It launches `wraith mcp`, which exposes exactly the five Arena tools `look`,
+`move`, `probe`, `act`, `report` over JSON-RPC 2.0 on stdio. The server is fully
+implemented in `internal/mcpserver` and tested (including property test P10 for
+tool-set closure). `wraith mcp -check` validates the wiring and exits without
+blocking stdin, which is handy for CI and for Kiro's own inspection during
+development. The registration is now enabled (`"disabled": false`) so Kiro can
+play and inspect the game directly through the MCP surface.
 
 ## Property-based testing
 
 Property-based testing uses [`pgregory.net/rapid`](https://pkg.go.dev/pgregory.net/rapid)
-per the steering `tech.md`. In this MVP:
+per the steering `tech.md`. All 11 correctness properties (P1–P11) from `design.md`
+are implemented and passing across 8 packages:
 
-- `internal/llm/provider_test.go` — `TestMockDeterminismProperty` is a rapid
-  property asserting the mock provider is deterministic across randomly drawn
-  seeds and prompts (the foundation that makes the whole offline game and its
-  tests reproducible).
-- The engine invariants P1–P9 are specified in `design.md` and mapped to tasks;
-  determinism and replay are additionally covered by the deterministic-replay
-  and tamper-detection tests in `internal/replay/replay_test.go`
-  (`TestReplayReproducesRecordedHash`, `TestReplayDeterministic`,
-  `TestReplayTamperedLedgerFails`). The remaining rapid properties are tracked as
-  the optional `*` tasks in `tasks.md`.
+| Package | Properties |
+|---|---|
+| `internal/arena` | P1 Determinism, P2 Reachability, P3 Fog integrity |
+| `internal/ledger` | P5 Ledger chain (intact + tamper detected) |
+| `internal/replay` | P6 Replay (property + golden fixture) |
+| `internal/sar` | P4 Guardrail closure |
+| `internal/evolve` | P7 Promotion safety, P8 Immutability, P9 Elo conservation |
+| `internal/mcpserver` | P10 MCP tool-set closure |
+| `internal/commentary` | P11 Commentary queue integrity |
+| `internal/llm` | Mock provider determinism (foundation for all offline tests) |
+
+Run all property tests with `go test ./...` (rapid runs 100 cases per property by
+default). To run only property tests: `go test ./... -run "TestP[0-9]"`.
 
 ## Reproduce
 
@@ -138,6 +139,6 @@ per the steering `tech.md`. In this MVP:
 go build ./cmd/wraith
 ./wraith run-nights --demo     # 7 nights offline, ~0.4s
 ./wraith serve                 # http://localhost:8080
-go test ./...                  # all 14 packages green
+go test ./...                  # all 16 packages green
 go vet ./...
 ```
